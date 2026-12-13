@@ -1,4 +1,12 @@
-# Haram Library Chatbot
+# Arabic-English FAQ Chatbot
+
+Built during cooperative training at the Haram Library to answer visitor questions across Arabic dialects.
+
+Stack: Python, Rasa, FastAPI, REST APIs
+
+Data: 28 real FAQs collected directly from library visitors
+
+Features: intent/entity recognition, dialogue flows refined with domain experts, web interface with real-time responses and voice alerts
 
 > Academic / COOP prototype. Additional setup and local model training are required to run locally. This repository is not a production deployment.
 
@@ -33,7 +41,7 @@ Browser -> FastAPI web app (:8000)
 
 All three services must run for the complete local FAQ workflow. The action endpoint is configured in `endpoints.yml`; the web app calls the Rasa REST webhook from `app.py`.
 
-## Local setup
+## How to run
 
 The project targets Python 3.10.18 and Rasa 3.6.21. Use a separate environment and run commands from the repository root.
 
